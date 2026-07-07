@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <!-- Brand Gradient matching the uploaded logo -->
+    <linearGradient id="brand-grad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#005BDB" />
+      <stop offset="40%" stop-color="#2B61E4" />
+      <stop offset="75%" stop-color="#6F39F5" />
+      <stop offset="100%" stop-color="#912BF8" />
+    </linearGradient>
+    
+    <!-- Subtle drop shadow for depth -->
+    <filter id="subtle-shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#0F172A" flood-opacity="0.25" />
+    </filter>
+  </defs>
+
+  <!-- Clean, light background for compatibility or transparent -->
+  <!-- We'll use transparent so it adapts perfectly to dark/light browser tabs and interfaces -->
+  <g filter="url(#subtle-shadow)">
+    <!-- Stylized 'N' Ribbon Path -->
+    <path 
+      d="M 140 330 L 230 180 L 305 285 L 370 180" 
+      fill="none" 
+      stroke="url(#brand-grad)" 
+      stroke-width="54" 
+      stroke-linecap="round" 
+      stroke-linejoin="round" 
+    />
+
+    <!-- Sparkling 4-point Star -->
+    <path 
+      d="M 374 110 Q 410 110 410 74 Q 410 110 446 110 Q 410 110 410 146 Q 410 110 374 110 Z" 
+      fill="url(#brand-grad)" 
+    />
+  </g>
+</svg>

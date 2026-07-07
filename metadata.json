@@ -1,0 +1,6 @@
+{
+  "name": "Video to JSON Prompt",
+  "description": "Analyze video frames using Gemini to reverse engineer videos into optimized JSON prompts for AI video generators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
